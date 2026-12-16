@@ -1,3 +1,4 @@
+<img width="1600" height="900" alt="a2644a69-4878-4433-8ef9-1b7d2a01cb77" src="https://github.com/user-attachments/assets/c59dfca2-2c43-4000-a29b-c27fc7c39965" />
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
 ### DATE: 
 
@@ -59,6 +60,7 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1600" height="900" alt="a2644a69-4878-4433-8ef9-1b7d2a01cb77" src="https://github.com/user-attachments/assets/957a9e29-1b58-496e-9934-6fa7e66c779e" />
 
 ### Name: 
 ### Register Number:
